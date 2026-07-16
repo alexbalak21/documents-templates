@@ -697,3 +697,73 @@ tr.fx-rate-row td {
 .bank-details {
     padding-top: 15px !important;
 }
+
+
+/* ==========================================================
+   Additional Styles for TSCA, USDA, Delivery Note Pages
+========================================================== */
+
+.statement-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.statement-block {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-left: 3px solid var(--primary);
+    background: var(--primary-light);
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+.statement-section {
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.signature-block {
+    margin-top: 30px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.signature-line {
+    margin-top: 25px;
+    width: 260px;
+    border-top: 1px solid #333;
+    padding-top: 6px;
+    font-size: 11px;
+    color: #666;
+}
+
+.delivery-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.delivery-table th {
+    background: var(--table-header);
+    border: 1px solid var(--border-dark);
+    padding: 6px;
+    font-size: 12px;
+}
+
+.delivery-table td {
+    border: 1px solid var(--border);
+    padding: 6px;
+    font-size: 12px;
+}
+
+.delivery-note-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
