@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>INVOICE</title>
+    <link rel="stylesheet" href="document.css">
+</head>
+
+<body class="document-page">
+    <div class="page">
+
+        <!-- COMPANY INFORMATION -->
+        <header class="header">
+            <div class="company">
+                <img src="logo.png" class="logo" alt="Logo">
+                <h2>NOVOCIB SAS</h2>
+                <p>Quai Jean Voisin, Boulevard de Châtillon</p>
+                <p>62200 Boulogne-sur-Mer - France</p>
+                <p>contact@novocib.com</p>
+                <div class="company-legal">
+                    SAS au capital 260 158 €<br>
+                    EORI# FR48237937700047<br>
+                    VAT# FR90482379377
+                </div>
+            </div>
+
+            <!-- TITLE -->
+            <div class="invoice-title">
+                <h1>INVOICE</h1>
+                <table class="invoice-info">
+                    <tbody>
+                        <tr>
+                            <th>Invoice #</th>
+                            <th>Date</th>
+                        </tr>
+                        <tr>
+                            <td>260709</td>
+                            <td>2026-07-09</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </header>
+
+        <!-- BILL TO -->
+        <div class="content">
+            <section class="bill-to">
+                <div class="section-title">BILL TO</div>
+                <div class="customer">
+                    <strong>Shigematsu & Co., Ltd.</strong><br>
+                    2-5 Awaji-machi 2 Chome, Chuo-ku Osaka<br>
+                    Zip 541-0047 — Japan<br>
+                    import@shigematsu.co.jp<br>
+                    <div class="customer-vat">ATTN: Akinori Sumiyoshi — TEL: +81-6-6231-6146</div>
+                </div>
+            </section>
+
+            <!-- PURCHASE ORDER + TRACKING -->
+            <table class="invoice-info extra-info mb-20 mt-10">
+                <tbody>
+                    <tr>
+                        <td>Purchase Order:</td>
+                        <td>SG-19406</td>
+                    </tr>
+                    <tr>
+                        <td>FedEx Tracking:</td>
+                        <td>874208523689</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- ITEMS -->
+            <table class="items">
+                <thead>
+                    <tr>
+                        <th class="name">ITEM</th>
+                        <th class="reference">REF.</th>
+                        <th class="price">UNIT PRICE (€)</th>
+                        <th class="qty">QTY</th>
+                        <th class="amount">TOTAL (€)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PRECICE® AMP Deaminase Assay Kit <br><span class="item-description">24 analyses, 2×5ml
+                                reaction mixture</span></td>
+                        <td>K-0709-05-2</td>
+                        <td class="center">€ 360.00</td>
+                        <td class="center">4</td>
+                        <td class="right">€ 1,440.00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- TOTALS -->
+            <div class="totals">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>Subtotal (excl. VAT)</td>
+                            <td class="right base-total">€ 1,440.00</td>
+                        </tr>
+                        <tr>
+                            <td>VAT</td>
+                            <td class="right base-total">€ 0.00</td>
+                        </tr>
+                        <tr class="grand-total">
+                            <td>TOTAL (€)</td>
+                            <td class="right base-total">€ 1,440.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="spacer"></div>
+
+            <!-- VAT MENTION -->
+            <div class="vat-mention">
+                VAT not applicable — export outside the European Union (Article 259 of the French Tax Code)
+            </div>
+
+            <!-- BANK FRENCH DETAILS (EUR) -->
+            <div class="bank-details">
+                <strong>Bank Details (France / EUR)</strong>
+                <table class="bank-info">
+                    <tbody>
+                        <tr>
+                            <td class="bank-label">Beneficiary:</td>
+                            <td>SAS NOVOCIB</td>
+                        </tr>
+                        <tr>
+                            <td class="bank-label">Bank name:</td>
+                            <td>BANQUE POPULAIRE AUVERGNE RHONE ALPES (BPAURA LYON GERLAND)</td>
+                        </tr>
+                        <tr>
+                            <td class="bank-label">Bank address:</td>
+                            <td>BPAURA – Agence Lyon Gerland</td>
+                        </tr>
+                        <tr>
+                            <td class="bank-label">Company address:</td>
+                            <td>LA CRIEE BAT ADMINISTRATIF, HALLE JEAN VOISIN, BOULEVARD DE CHATILLON, 62200
+                                BOULOGNE-SUR-MER, France</td>
+                        </tr>
+                        <tr>
+                            <td class="bank-label">IBAN:</td>
+                            <td><strong>FR76 1680 7004 0081 0876 0421 151</strong></td>
+                        </tr>
+                        <tr>
+                            <td class="bank-label">BIC / SWIFT:</td>
+                            <td>CCBPFRPPGRE</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- TERMS & CONDITIONS -->
+            <div class="terms-block">
+                <strong>Terms &amp; Conditions</strong>
+                <div class="terms-content">
+                    - <b>Payment Terms</b>: Payment must be received within 30 days from reception of invoice.
+                    - <b>Fixed recovery fee</b>: 40 € may be applied in case of late payment.
+                    - <b>Payment method</b>: European or International Transfer.
+                    - <b>Product information</b>: Non hazardous material — HS code 3822.19.000
+                    - <b>Usage</b>: For Research Purposes — produced and packed in France.
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="thanks">Thank you for your business!</div>
+            <div class="contact">
+                If you have any questions regarding this invoice, please contact us.<br>
+                • contact@novocib.com
+            </div>
+        </footer>
+
+    </div>
+</body>
+
+</html>
