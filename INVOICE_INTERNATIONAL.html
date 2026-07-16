@@ -75,11 +75,13 @@
             <table class="items">
                 <thead>
                     <tr>
-                        <th class="name">ITEM</th>
+                        <th class="name">ITEM / PRODUCTION UNIT</th>
                         <th class="reference">REF.</th>
                         <th class="price">UNIT PRICE (€)</th>
                         <th class="qty">QTY</th>
                         <th class="amount">TOTAL (€)</th>
+                        <!-- WHEN THE CURRENCY IS OTHER THAN € -->
+                        <th class="amount fx-col">CURRENCY AMOUNT</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -90,6 +92,8 @@
                         <td class="center">€ 360.00</td>
                         <td class="center">4</td>
                         <td class="right">€ 1,440.00</td>
+                        <!-- WHEN THE CURRENCY IS OTHER THAN € -->
+                        <td class="right fx-col" style="padding-right: 8px;">₹ 155,520.00</td>
                     </tr>
                 </tbody>
             </table>
@@ -101,14 +105,25 @@
                         <tr>
                             <td>Subtotal (excl. VAT)</td>
                             <td class="right base-total">€ 1,440.00</td>
+                            <!-- WHEN THE CURRENCY IS OTHER THAN € -->
+                            <td class="right fx-col">₹ 155,520.00</td>
                         </tr>
                         <tr>
                             <td>VAT</td>
                             <td class="right base-total">€ 0.00</td>
+                            <!-- WHEN THE CURRENCY IS OTHER THAN € -->
+                            <td class="right fx-col">₹ 0.00</td>
                         </tr>
                         <tr class="grand-total">
                             <td>TOTAL (€)</td>
                             <td class="right base-total">€ 1,440.00</td>
+                            <!-- WHEN THE CURRENCY IS OTHER THAN € -->
+                            <td class="right fx-col">₹ 155,520.00</td>
+                        </tr>
+                        <!-- WHEN THE CURRENCY IS OTHER THAN € -->
+                        <tr class="fx-rate-row">
+                            <td colspan="3" class="fx-rate-note">
+                                Conversion rate: 1&nbsp;USD&nbsp;=&nbsp;108.0000&nbsp;INR </td>
                         </tr>
                     </tbody>
                 </table>
@@ -121,31 +136,31 @@
                 VAT not applicable — export outside the European Union (Article 259 of the French Tax Code)
             </div>
 
-            <!-- BANK FRENCH DETAILS (EUR) -->
+            <!-- BANK INTERNATIONAL DETAILS -->
             <div class="bank-details">
-                <strong>Bank Details (France / EUR)</strong>
+                <strong>Bank Details (International / USD)</strong>
                 <table class="bank-info">
                     <tbody>
                         <tr>
                             <td class="bank-label">Beneficiary:</td>
-                            <td>SAS NOVOCIB</td>
+                            <td>SAS NOVOCIB-CAV USD</td>
                         </tr>
                         <tr>
                             <td class="bank-label">Bank name:</td>
-                            <td>BANQUE POPULAIRE AUVERGNE RHONE ALPES (BPAURA LYON GERLAND)</td>
+                            <td>BANQUE POPULAIRE AUVERGNE RHÔNE ALPES (BPAURA)</td>
                         </tr>
                         <tr>
                             <td class="bank-label">Bank address:</td>
-                            <td>BPAURA – Agence Lyon Gerland</td>
+                            <td>215 Avenue Jean Jaurès, 69007 Lyon, France</td>
                         </tr>
                         <tr>
                             <td class="bank-label">Company address:</td>
-                            <td>LA CRIEE BAT ADMINISTRATIF, HALLE JEAN VOISIN, BOULEVARD DE CHATILLON, 62200
-                                BOULOGNE-SUR-MER, France</td>
+                            <td>LA CRIEE BAT ADMINISTRATIF, HALLE JEAN VOISIN,
+                                BOULEVARD DE CHATILLON, 62200 BOULOGNE-SUR-MER, France</td>
                         </tr>
                         <tr>
                             <td class="bank-label">IBAN:</td>
-                            <td><strong>FR76 1680 7004 0081 0876 0421 151</strong></td>
+                            <td><strong>FR76 1680 7004 0081 3911 3449 109</strong></td>
                         </tr>
                         <tr>
                             <td class="bank-label">BIC / SWIFT:</td>
@@ -154,6 +169,7 @@
                     </tbody>
                 </table>
             </div>
+
             <!-- TERMS & CONDITIONS -->
             <div class="terms-block">
                 <strong>Terms &amp; Conditions</strong>
